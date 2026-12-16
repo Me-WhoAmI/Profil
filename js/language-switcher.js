@@ -355,8 +355,7 @@ const translations = {
         "exp2_item1_new": "Fluent English communication about AI ecosystems – system design, agents, RAG, MLOps, security, governance & trade-offs",
         "exp2_item2_new": "English technical discussions on AI/ML theory, model architectures (transformers), training/inference & hardware/infrastructure",
         "exp2_item3_new": "Active reading & comprehension of English-language AI literature and documentation",  
-        "experience_title": "Professional Experience",
-        
+        "experience_title": "Professional Experience",       
         "exp1_date": "09/2024 - 07/2026",
         "exp1_title": "Professional Reorientation",
         "exp1_company": "Self-employed",
